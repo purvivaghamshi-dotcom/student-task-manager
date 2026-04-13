@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 let tasks = [
   {
     id: 1,
-    title: "Complete React Assignment",
+    title: "Complete Assignment",
     completed: false
   }
 ];
